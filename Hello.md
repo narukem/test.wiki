@@ -2,5 +2,3 @@
 
 - hello
   - world
-
-## hello
